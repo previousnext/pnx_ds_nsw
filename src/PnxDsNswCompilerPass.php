@@ -15,6 +15,7 @@ use Symfony\Component\DependencyInjection\ContainerBuilder;
 final class PnxDsNswCompilerPass implements CompilerPassInterface {
 
   public function process(ContainerBuilder $container): void {
+    /** @var array<class-string<\Pinto\List\ObjectListInterface>> $pintoLists */
     $pintoLists = $container->getParameter('pinto.lists');
     \array_push($pintoLists, ...NswLists::Lists);
     $container->setParameter('pinto.lists', $pintoLists);
