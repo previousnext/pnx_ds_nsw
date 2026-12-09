@@ -10,7 +10,7 @@ use PreviousNext\Ds\Nsw\Utility\Twig;
 
 final class Hooks {
 
-  public const RENDER_ARRAY_KEY_TO_TWIG_TYPE = '__twigTypeVar';
+  public const string RENDER_ARRAY_KEY_TO_TWIG_TYPE = '__twigTypeVar';
 
   #[Hook('system_info_alter')]
   public function systemInfoAlter(array &$info, Extension $file, string $type): void {
